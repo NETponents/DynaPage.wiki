@@ -5,4 +5,4 @@ This is the place for all documentation of usage of DynaPage.
 
 
 Current stage:
-<h4>Alpha 0.1.33 "Ripe Apple"</h4>
+<h4>Alpha 0.1 "Ripe Apple" Build 42</h4>

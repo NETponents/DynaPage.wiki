@@ -21,4 +21,4 @@ This error is caused by a missing file. Check to see that you used FTP on the co
 This probably means that you have not installed the newest version of PHP. Either that or your web server software is broken. Ask your server administrator for help.
 
 "Windows cannot find a program to open this file"
-If you see this or a similar error, your computer is not configured on how to open .php files. For Windows users, right click on the file and click "Open With...". Select notepad from the list. For all other operating systems, check out Notepad++.
+If you see this when you try to visit your /index.php, you have not installed PHP yet. Install it, then restart your computer. If you continue to have this problem your server software does not support PHP. Try XAMPP (for all platforms).

@@ -6,7 +6,7 @@
 4. Either you or your server web administrator open the file login.php and fill out your mySQL connection information.
 5. FTP the all of the unzipped files onto the wwwroot of your server. For help with this, see below.
 6. visit _yourdomain.com_/doc/starthere.txt and follow the instructions there to set up your installation. If you get a 401 error, you are most likely using a version of DynaPage that does not support SQL connections.
-7. Visit _yourdomain.com_/index.php. If you see an error stating that there are no posts, congratulations! you have set up DynaPage sucessfully! If you see another error or you get a 401 or a 503 error, see below.
+7. Visit _yourdomain.com_/index.php. If you see an error stating that there are no posts, congratulations! you have set up DynaPage sucessfully! If you see another error or you get a 404 or a 503 error, see below.
 
 If you were able to set up DynaPage, go over to the Getting Started page to learn how to customize your installation and write your first post.
 
@@ -14,7 +14,7 @@ Troubleshooting
 =================
 If you encountered errors, see the following sections.
 
-401 Error
+404 Error
 This error is caused by a missing file. Check to see that you used FTP on the correct files and that they were moved to the correct directory on the server.
 
 503 And Other Errors

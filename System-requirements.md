@@ -15,6 +15,7 @@ This is the minimum setup that DynaPage will run on. We recommend this setup for
 ##Recommended
 This is the optimal setup for DynaPage. Use this if you are a larger business, you plan on generating a lot of content, or you expect more than 1,000 visitors a month. Included below are also suggestions for usage in a cluster (Hadoop), which is not needed unless you project more than 500,000 visitors a month. 
 + Windows Server 2012 R2/Ubuntu Server 14.04+/Ubuntu Cloud with Hadoop (64 bit)
++ IIS/Apache (newest version)
 + Vsphere/Proxmox/Docker
 + VT-x CPU support (not needed with Docker)
 + 1.5+ Ghz Dual Core CPU

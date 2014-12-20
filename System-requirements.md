@@ -9,7 +9,7 @@ This is the minimum setup that DynaPage will run on. We recommend this setup for
 + 100 MB HDD Space
 + MySQL (newest)
 + DHCP/Static IP address*
-+ Ethernet/WiFi adapter
++ Ethernet/WiFi adapter  
 *WARNING: Some components of DynaPage will not work if you are assigned an IP address through DHCP.
 
 ##Recommended

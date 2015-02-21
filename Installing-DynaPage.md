@@ -3,8 +3,9 @@
 1. Download .zip file
 2. Unzip said .zip file
 3. Copy all files in .zip file to wwwroot on webserver
-***
-Done! You can now visit your.site.com and start working on your site. By default the username is Admin and the password is dynapage
+4. Visit your.site.com
+5. Log in as 'admin' and password is 'dynapage'
+6. Write your first post!
 
 If you were able to set up DynaPage, go over to the Getting Started page to learn how to write your first post.
 

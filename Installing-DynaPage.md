@@ -1,14 +1,11 @@
-#NOTE: these instructions are for version Alpha 1.0. These instructions will not reflect the process used in the production version.
+#NOTE: these instructions are for version Alpha 1.0. Read the included documentation for help installing 2.0
 
-1. download .zip file of the latest stable build from the project's main page
-2. Unzip the contents of the .zip file onto a folder on your computer. Remember where this folder is located.
-3. Open the file settings.php in notepad and follow the instructions to set up the details of your blog.
-4. Either you or your server web administrator open the file login.php and fill out your mySQL connection information.
-5. FTP the all of the unzipped files onto the wwwroot of your server. For help with this, see below.
-6. visit _yourdomain.com_/doc/starthere.txt and follow the instructions there to set up your installation. If you get a 401 error, you are most likely using a version of DynaPage that does not support SQL connections.
-7. Visit _yourdomain.com_/index.php. If you see an error stating that there are no posts, congratulations! you have set up DynaPage sucessfully! If you see another error or you get a 404 or a 503 error, see below.
+1. Download .zip file
+2. Unzip said .zip file
+3. Copy all files in .zip file to wwwroot on webserver
+Done! You can now visit your.site.com and start working on your site. By default the username is Admin and the password is dynapage
 
-If you were able to set up DynaPage, go over to the Getting Started page to learn how to customize your installation and write your first post.
+If you were able to set up DynaPage, go over to the Getting Started page to learn how to write your first post.
 
 Troubleshooting
 =================
@@ -16,6 +13,9 @@ If you encountered errors, see the following sections.
 
 404 Error
 This error is caused by a missing file. Check to see that you used FTP on the correct files and that they were moved to the correct directory on the server.
+
+500 Error
+This is a problem on our end. Let us know ASAP to help us help you have a better experience with Dynapage.
 
 503 And Other Errors
 This probably means that you have not installed the newest version of PHP. Either that or your web server software is broken. Ask your server administrator for help.

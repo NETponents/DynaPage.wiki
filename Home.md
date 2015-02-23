@@ -13,4 +13,4 @@ Current Beta:
 Current Nightly:
 <h4>Alpha 0.1 "Ripe Apple" Build 148</h4>
 Current Development ([Testing Site](http://dynapage.azurewebsites.com)):
-<h4>Alpha 0.1 "Ripe Apple" Build 148</h4>
+<h4>Alpha 0.1 "Ripe Apple" Build 150</h4>
